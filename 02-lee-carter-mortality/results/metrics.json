@@ -1,0 +1,60 @@
+{
+  "data": {
+    "population": "England and Wales, males",
+    "ages": [
+      0,
+      100
+    ],
+    "years": [
+      1961,
+      2011
+    ],
+    "deaths": 14028946.0
+  },
+  "fit": {
+    "training_years": [
+      1961,
+      2001
+    ],
+    "variance_explained_first": 0.9064601806181701,
+    "variance_explained_second": 0.024027120355937157,
+    "drift_per_year": -1.549157535989667
+  },
+  "backtest": {
+    "test_years": [
+      2002,
+      2011
+    ],
+    "lee_carter": {
+      "rmse_log_rate": 0.14893707704770937,
+      "mean_abs_pct_error": 0.11022343676331804,
+      "life_expectancy_error_final_year": -1.4468250169236825,
+      "life_expectancy_65_error_final_year": -1.4355727592255256
+    },
+    "no_improvement": {
+      "rmse_log_rate": 0.1932413963986944,
+      "mean_abs_pct_error": 0.1679673646450095,
+      "life_expectancy_error_final_year": -3.094809249418276,
+      "life_expectancy_65_error_final_year": -2.4057847808143755
+    },
+    "interval_coverage_95": 0.5821782178217821,
+    "observed_life_expectancy_final_year": 79.0486785112792,
+    "observed_life_expectancy_65_final_year": 18.43432335783404
+  },
+  "rolling_backtest": {
+    "origins": 17,
+    "lee_carter_rmse": 0.12420695629776507,
+    "no_improvement_rmse": 0.1769817412302013,
+    "lee_carter_e0_error": -1.1866238932325937,
+    "no_improvement_e0_error": -2.6956986359974553,
+    "coverage_95": 0.7196854979615609,
+    "origins_where_lee_carter_wins": 17
+  },
+  "cohort_residual": {
+    "most_overpredicted_birth_year": 1946,
+    "mean_log_residual": -0.11448624817641238
+  },
+  "full_fit": {
+    "variance_explained_first": 0.9305744853656822
+  }
+}
