@@ -1,0 +1,82 @@
+{
+  "policy": "age 40, 20 years, sum assured 100,000, continuous premium",
+  "interest": 0.05,
+  "endowment": {
+    "annual_premium": 3010.9837353068283,
+    "reserve_at_10": 38029.109183866894,
+    "peak_reserve": 100000.0,
+    "peak_time": 20.0,
+    "euler_max_error_monthly_steps": 119.57629588438576,
+    "rk4_max_error_monthly_steps": 1.3644122986988805e-07,
+    "euler_max_error_yearly_steps": 1463.2715483424863,
+    "rk4_max_error_yearly_steps": 0.002944128789295064,
+    "euler_observed_order": 1.00766102465909,
+    "rk4_observed_order": 4.01554384737259,
+    "stress": {
+      "interest 1 point lower": {
+        "reserve_at_10": 43084.54008288312,
+        "change": 5055.430899016224,
+        "change_pct": 13.29358222558863
+      },
+      "interest 1 point higher": {
+        "reserve_at_10": 33508.2193675536,
+        "change": -4520.889816313298,
+        "change_pct": -11.887971907138962
+      },
+      "mortality 10% higher": {
+        "reserve_at_10": 38075.24658814467,
+        "change": 46.137404277775204,
+        "change_pct": 0.12132128589892321
+      },
+      "mortality 20% higher": {
+        "reserve_at_10": 38121.33061317719,
+        "change": 92.2214293102952,
+        "change_pct": 0.2425022076231409
+      },
+      "mortality 20% lower": {
+        "reserve_at_10": 37936.67394261494,
+        "change": -92.43524125195108,
+        "change_pct": -0.2430644399400328
+      }
+    }
+  },
+  "term": {
+    "annual_premium": 118.27260260949429,
+    "reserve_at_10": 567.7571739077667,
+    "peak_reserve": 612.465603659327,
+    "peak_time": 12.666666666666666,
+    "euler_max_error_monthly_steps": 7.243105058217111,
+    "rk4_max_error_monthly_steps": 7.1383965405402705e-09,
+    "euler_max_error_yearly_steps": 90.51310893315542,
+    "rk4_max_error_yearly_steps": 0.0001586851701631531,
+    "euler_observed_order": 1.0158696842215382,
+    "rk4_observed_order": 4.027410875344966,
+    "stress": {
+      "interest 1 point lower": {
+        "reserve_at_10": 606.2803682881016,
+        "change": 38.52319438033487,
+        "change_pct": 6.785153257542631
+      },
+      "interest 1 point higher": {
+        "reserve_at_10": 532.2597721392854,
+        "change": -35.49740176848138,
+        "change_pct": -6.252215454039867
+      },
+      "mortality 10% higher": {
+        "reserve_at_10": 716.618895727072,
+        "change": 148.86172181930522,
+        "change_pct": 26.219258630360898
+      },
+      "mortality 20% higher": {
+        "reserve_at_10": 865.208968374978,
+        "change": 297.45179446721124,
+        "change_pct": 52.3906712476931
+      },
+      "mortality 20% lower": {
+        "reserve_at_10": 269.21669947107637,
+        "change": -298.5404744366904,
+        "change_pct": -52.582422232006685
+      }
+    }
+  }
+}
