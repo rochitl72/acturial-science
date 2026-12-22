@@ -1,0 +1,96 @@
+{
+  "valuation": "end of 2007; outcome is cumulative paid at development year 10",
+  "dropped": {
+    "incomplete": 107,
+    "too_small": 354,
+    "non_positive_paid": 42,
+    "no_reserve_or_error": 0
+  },
+  "coverage_95_standard_error_points": 2.567749169786952,
+  "summary": {
+    "Private motor": {
+      "triangles": 90,
+      "actual_unpaid_musd": 18730.672,
+      "chain_ladder_error_pct": 0.703816314763217,
+      "cape_cod_error_pct": 4.82443140311688,
+      "median_abs_error_pct_of_ultimate": 1.3535254157280685,
+      "cape_cod_median_abs_error_pct_of_ultimate": 1.5198347732756006,
+      "coverage_75": 50.0,
+      "coverage_95": 77.77777777777779,
+      "actual_below_95": 18.88888888888889,
+      "actual_above_95": 3.3333333333333335
+    },
+    "Commercial motor": {
+      "triangles": 67,
+      "actual_unpaid_musd": 2266.402,
+      "chain_ladder_error_pct": -8.309112844959987,
+      "cape_cod_error_pct": 3.4971771363314197,
+      "median_abs_error_pct_of_ultimate": 3.5884736329130495,
+      "cape_cod_median_abs_error_pct_of_ultimate": 3.6562768692691603,
+      "coverage_75": 56.71641791044776,
+      "coverage_95": 83.5820895522388,
+      "actual_below_95": 2.9850746268656714,
+      "actual_above_95": 13.432835820895523
+    },
+    "Workers' compensation": {
+      "triangles": 36,
+      "actual_unpaid_musd": 2576.148,
+      "chain_ladder_error_pct": -7.4858242657195095,
+      "cape_cod_error_pct": 7.7419534412229485,
+      "median_abs_error_pct_of_ultimate": 3.963597685916635,
+      "cape_cod_median_abs_error_pct_of_ultimate": 5.052939413112294,
+      "coverage_75": 52.77777777777778,
+      "coverage_95": 66.66666666666666,
+      "actual_below_95": 13.88888888888889,
+      "actual_above_95": 19.444444444444446
+    },
+    "Other liability": {
+      "triangles": 64,
+      "actual_unpaid_musd": 2308.946,
+      "chain_ladder_error_pct": 16.56861861243879,
+      "cape_cod_error_pct": 22.069651101468523,
+      "median_abs_error_pct_of_ultimate": 11.154142315709787,
+      "cape_cod_median_abs_error_pct_of_ultimate": 9.139691134206318,
+      "coverage_75": 50.0,
+      "coverage_95": 75.0,
+      "actual_below_95": 6.25,
+      "actual_above_95": 18.75
+    },
+    "Medical malpractice": {
+      "triangles": 6,
+      "actual_unpaid_musd": 649.565,
+      "chain_ladder_error_pct": -34.42184293160374,
+      "cape_cod_error_pct": 33.87152959440447,
+      "median_abs_error_pct_of_ultimate": 11.507885921859343,
+      "cape_cod_median_abs_error_pct_of_ultimate": 7.532579785406999,
+      "coverage_75": 50.0,
+      "coverage_95": 66.66666666666666,
+      "actual_below_95": 0.0,
+      "actual_above_95": 33.33333333333333
+    },
+    "Product liability": {
+      "triangles": 6,
+      "actual_unpaid_musd": 108.991,
+      "chain_ladder_error_pct": 25.958692260809002,
+      "cape_cod_error_pct": 24.916359784740404,
+      "median_abs_error_pct_of_ultimate": 11.82796275746719,
+      "cape_cod_median_abs_error_pct_of_ultimate": 8.648355238503932,
+      "coverage_75": 66.66666666666666,
+      "coverage_95": 83.33333333333334,
+      "actual_below_95": 16.666666666666664,
+      "actual_above_95": 0.0
+    },
+    "All lines": {
+      "triangles": 269,
+      "actual_unpaid_musd": 26640.724,
+      "chain_ladder_error_pct": -0.2330020590057158,
+      "cape_cod_error_pct": 7.278718140337959,
+      "median_abs_error_pct_of_ultimate": 3.5507617171455683,
+      "cape_cod_median_abs_error_pct_of_ultimate": 3.6562768692691603,
+      "coverage_75": 52.41635687732342,
+      "coverage_95": 76.95167286245353,
+      "actual_below_95": 10.780669144981413,
+      "actual_above_95": 12.267657992565056
+    }
+  }
+}

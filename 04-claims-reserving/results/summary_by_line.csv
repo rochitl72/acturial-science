@@ -1,0 +1,8 @@
+line,triangles,actual_unpaid_musd,chain_ladder_error_pct,cape_cod_error_pct,median_abs_error_pct_of_ultimate,cape_cod_median_abs_error_pct_of_ultimate,coverage_75,coverage_95,actual_below_95,actual_above_95
+Private motor,90,18730.7,0.7,4.8,1.4,1.5,50.0,77.8,18.9,3.3
+Commercial motor,67,2266.4,-8.3,3.5,3.6,3.7,56.7,83.6,3.0,13.4
+Workers' compensation,36,2576.1,-7.5,7.7,4.0,5.1,52.8,66.7,13.9,19.4
+Other liability,64,2308.9,16.6,22.1,11.2,9.1,50.0,75.0,6.2,18.8
+Medical malpractice,6,649.6,-34.4,33.9,11.5,7.5,50.0,66.7,0.0,33.3
+Product liability,6,109.0,26.0,24.9,11.8,8.6,66.7,83.3,16.7,0.0
+All lines,269,26640.7,-0.2,7.3,3.6,3.7,52.4,77.0,10.8,12.3
