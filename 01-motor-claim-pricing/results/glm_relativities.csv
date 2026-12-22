@@ -1,0 +1,49 @@
+term,relativity,low95,high95
+Intercept,0.0406,0.0295,0.056
+"C(age_band, Treatment('40-49'))[T.18-20]",1.0637,0.9342,1.2112
+"C(age_band, Treatment('40-49'))[T.21-25]",0.6867,0.6307,0.7476
+"C(age_band, Treatment('40-49'))[T.26-30]",0.5925,0.5509,0.6373
+"C(age_band, Treatment('40-49'))[T.31-39]",0.7354,0.6966,0.7763
+"C(age_band, Treatment('40-49'))[T.50-69]",0.9608,0.9157,1.008
+"C(age_band, Treatment('40-49'))[T.70+]",0.9624,0.8908,1.0398
+"C(veh_age_band, Treatment('2-10'))[T.0-1]",0.9649,0.9111,1.0218
+"C(veh_age_band, Treatment('2-10'))[T.11+]",0.8236,0.7894,0.8593
+C(power_band)[T.5],1.0596,0.9953,1.1281
+C(power_band)[T.6],1.0833,1.0186,1.1521
+C(power_band)[T.7],1.066,1.0029,1.1332
+C(power_band)[T.8],1.0828,0.9921,1.1817
+C(power_band)[T.9],1.2707,1.1868,1.3606
+C(VehBrand)[T.B10],1.0142,0.9054,1.136
+C(VehBrand)[T.B11],1.2218,1.084,1.3771
+C(VehBrand)[T.B12],0.7801,0.7317,0.8317
+C(VehBrand)[T.B13],1.0355,0.91,1.1783
+C(VehBrand)[T.B14],0.8276,0.6414,1.0679
+C(VehBrand)[T.B2],0.9927,0.9445,1.0433
+C(VehBrand)[T.B3],1.0572,0.9869,1.1326
+C(VehBrand)[T.B4],1.04,0.947,1.1421
+C(VehBrand)[T.B5],1.1108,1.0266,1.2019
+C(VehBrand)[T.B6],1.0279,0.9397,1.1243
+C(VehGas)[T.Regular],0.8384,0.8068,0.8712
+C(Region)[T.Aquitaine],1.046,0.7628,1.4343
+C(Region)[T.Auvergne],1.0132,0.6897,1.4884
+C(Region)[T.Basse-Normandie],0.9935,0.7129,1.3845
+C(Region)[T.Bourgogne],1.0493,0.7469,1.4741
+C(Region)[T.Bretagne],0.9919,0.7271,1.3529
+C(Region)[T.Centre],0.9953,0.7331,1.3512
+C(Region)[T.Champagne-Ardenne],1.1356,0.7375,1.7486
+C(Region)[T.Corse],1.1459,0.774,1.6966
+C(Region)[T.Franche-Comte],1.0749,0.633,1.8252
+C(Region)[T.Haute-Normandie],1.0083,0.7047,1.4425
+C(Region)[T.Ile-de-France],0.9853,0.7239,1.3412
+C(Region)[T.Languedoc-Roussillon],1.0368,0.7562,1.4214
+C(Region)[T.Limousin],1.3705,0.9486,1.9802
+C(Region)[T.Lorraine],0.9358,0.673,1.3012
+C(Region)[T.Midi-Pyrenees],0.8227,0.5874,1.1523
+C(Region)[T.Nord-Pas-de-Calais],1.0358,0.7545,1.4219
+C(Region)[T.Pays-de-la-Loire],1.0473,0.7672,1.4299
+C(Region)[T.Picardie],1.1721,0.8322,1.6508
+C(Region)[T.Poitou-Charentes],1.0655,0.7739,1.4669
+C(Region)[T.Provence-Alpes-Cotes-D'Azur],1.1212,0.8246,1.5245
+C(Region)[T.Rhone-Alpes],1.2176,0.8967,1.6532
+bm,7.868,7.256,8.5317
+log_density,1.0754,1.0631,1.0878

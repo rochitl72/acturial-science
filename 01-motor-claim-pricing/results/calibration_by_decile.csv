@@ -1,0 +1,21 @@
+model,decile,predicted,observed,claims
+Poisson GLM,1,0.03552,0.03222,232.0
+Poisson GLM,2,0.04319,0.03958,285.0
+Poisson GLM,3,0.04808,0.04667,336.0
+Poisson GLM,4,0.05253,0.04473,322.0
+Poisson GLM,5,0.05698,0.06069,437.0
+Poisson GLM,6,0.0622,0.05847,421.0
+Poisson GLM,7,0.06904,0.07319,527.0
+Poisson GLM,8,0.07962,0.08931,643.0
+Poisson GLM,9,0.10256,0.11722,844.0
+Poisson GLM,10,0.18456,0.18112,1304.0
+Boosted trees,1,0.03154,0.02611,188.0
+Boosted trees,2,0.03976,0.03722,268.0
+Boosted trees,3,0.04481,0.04278,308.0
+Boosted trees,4,0.04979,0.05083,366.0
+Boosted trees,5,0.05518,0.05472,394.0
+Boosted trees,6,0.06144,0.05834,420.0
+Boosted trees,7,0.0693,0.07237,521.0
+Boosted trees,8,0.08047,0.08056,580.0
+Boosted trees,9,0.10295,0.10055,724.0
+Boosted trees,10,0.20127,0.21974,1582.0

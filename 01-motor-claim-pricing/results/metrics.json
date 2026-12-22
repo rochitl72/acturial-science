@@ -1,0 +1,78 @@
+{
+  "data": {
+    "rows": 677991,
+    "claim_records": 26444,
+    "exposure_capped": 1224,
+    "claim_count_capped": 8,
+    "rows_sharing_rating_factors": 257910
+  },
+  "split": {
+    "train_policies": 542078,
+    "test_policies": 135913,
+    "train_claims": 21054,
+    "test_claims": 5351
+  },
+  "frequency": {
+    "tree_settings": {
+      "learning_rate": 0.05,
+      "max_iter": 150,
+      "max_leaf_nodes": 32,
+      "min_samples_leaf": 200
+    },
+    "tree_cv_deviance": 0.23666192426430788,
+    "models": {
+      "Flat rate": {
+        "test_deviance": 0.2552655230209701,
+        "deviance_explained": 0.0,
+        "predicted_over_observed": 0.9893133654084276
+      },
+      "Poisson GLM": {
+        "test_deviance": 0.24310704501253524,
+        "deviance_explained": 0.04763070964125482,
+        "predicted_over_observed": 0.9879857855740937,
+        "mean_abs_decile_error": 0.08322424038507756,
+        "max_abs_decile_error": 0.17447716841629313
+      },
+      "Boosted trees": {
+        "test_deviance": 0.2380660234860164,
+        "deviance_explained": 0.06737885841928115,
+        "predicted_over_observed": 0.9909819569874041,
+        "mean_abs_decile_error": 0.055672817295302254,
+        "max_abs_decile_error": 0.20774435647790135
+      }
+    },
+    "trees_vs_glm_deviance_reduction": {
+      "estimate": 0.02073581012947978,
+      "ci95": [
+        0.017340812825751818,
+        0.02397266994216951
+      ]
+    },
+    "glm_pearson_dispersion": 1.7152767015918786,
+    "random_split_check": {
+      "trees_vs_glm_deviance_reduction": 0.021795623631672312,
+      "test_rows_with_twin_in_training": 0.32453556448473186
+    }
+  },
+  "severity": {
+    "train_policies_with_payment": 19904,
+    "test_policies_with_payment": 5040,
+    "flat_test_gamma_deviance": 1.318767886794981,
+    "glm_test_gamma_deviance": 1.3098045601622792,
+    "deviance_explained": 0.006796743174028563,
+    "claims_above_cap": 41,
+    "share_of_cost_from_top_1pct_claims": 0.3798643155348226,
+    "median_claim": 1172.0,
+    "mean_claim": 2265.5126493722582,
+    "largest_claim": 4075400.56
+  },
+  "pure_premium": {
+    "large_claim_loading": 1.1333946000879447,
+    "payments_per_recorded_claim": 1.0018523795953262,
+    "glm_total_predicted_over_actual": 0.7367763580468801,
+    "glm_total_predicted_over_actual_capped": 1.002227217629483,
+    "average_annual_premium_glm": 155.71818140902715,
+    "gini_capped_cost_glm": 0.33323975773616277,
+    "gini_capped_cost_trees_frequency": 0.37049384738703806
+  }
+}
