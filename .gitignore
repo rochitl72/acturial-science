@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+01-motor-claim-pricing/data/*.rda
+04-claims-reserving/data/*.csv
+02-lee-carter-mortality/data/

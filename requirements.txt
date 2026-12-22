@@ -1,0 +1,9 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.9
+scikit-learn>=1.5
+statsmodels>=0.14.2
+pyreadr>=0.5
+rdata>=0.11
+pytest>=8.0
